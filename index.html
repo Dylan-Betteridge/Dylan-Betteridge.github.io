@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dylan Betteridge | Engineering Portfolio</title>
+<meta name="description" content="BYU Mechanical Engineering Student · Design Engineer. Seeking a Summer 2027 mechanical engineering internship. Projects: STOL Fixed-Wing UAV, Adjustable Tensegrity Structure, Machined Mini Cannon.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dylan Betteridge | Engineering Portfolio">
+<meta property="og:description" content="BYU Mechanical Engineering Student · Design Engineer. Seeking a Summer 2027 mechanical engineering internship. Projects: STOL Fixed-Wing UAV, Adjustable Tensegrity Structure, Machined Mini Cannon.">
+<meta name="theme-color" content="#323b4c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23323b4c'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%23fff' text-anchor='middle'%3EDB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;600;700;800&family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>:root{box-sizing:border-box}body{margin:0;padding:0;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style id="css">/* VOICE work: a professional engineering portfolio read by recruiters and engineers
+   IDEA an engineering drawing set: every project is a sheet with a border, zone ticks and a title block
+   PICTURE the project photos themselves, large and framed like drawing views; the header carries a blueprint grid and a dimension line
+   COLOUR white paper, ink #1c2230, the resume's navy #323b4c in full-width bands, CAD steel blue #9dbad6 for lines
+   TYPE League Spartan (closest free match to the resume's "Now") + Lato, as on the resume
+   LAYOUT laptop: navy band, name left and bio right, three project cards, then full-width sheets; phone: one column */
+:root{color-scheme:light;--navy:#323b4c;--ink:#1c2230;--body:#2a3140;--mut:#586274;--rule:#cfd6df;--hair:#e3e7ed;--paper:#fff;--tint:#f4f6f9;--steel:#9dbad6;--blue:#2f5f8f;--red:#b23a3a;--gl:max(5vw,16px,env(safe-area-inset-left,0px));--gr:max(5vw,16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Lato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,.ls{font-family:"League Spartan",Futura,"Century Gothic",sans-serif}
+.in{max-width:1180px;margin:0 auto}
+.band{padding-left:var(--gl);padding-right:var(--gr)}
+.grid-bg{background-color:var(--navy);background-image:linear-gradient(rgba(157,186,214,.15) 1px,transparent 1px),linear-gradient(90deg,rgba(157,186,214,.15) 1px,transparent 1px),linear-gradient(rgba(157,186,214,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(157,186,214,.06) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:-1px -1px}
+.top{color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(40px,6vw,76px));padding-bottom:clamp(36px,5vw,60px)}
+.top .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,4.5vw,64px);align-items:end}
+.name{margin:0;font-weight:800;font-size:clamp(40px,6.6vw,78px);line-height:.95;letter-spacing:.005em;text-transform:uppercase}
+.dim{position:relative;height:14px;margin:20px 0 18px;max-width:640px}
+.dim::before{content:"";position:absolute;left:0;right:0;top:7px;border-top:1px solid var(--steel)}
+.dim i{position:absolute;top:0;width:1px;height:14px;background:var(--steel)}
+.dim b{position:absolute;top:3px;width:0;height:0;border:4px solid transparent}
+.dim .l{left:1px;border-right:9px solid var(--steel);border-left:0}
+.dim .r{right:1px;border-left:9px solid var(--steel);border-right:0}
+.dim span{position:absolute;left:50%;top:0;transform:translateX(-50%);background:var(--navy);padding:0 10px;font:600 11px/14px "League Spartan",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);white-space:nowrap}
+.sub{margin:0;font:400 clamp(17px,2vw,22px)/1.25 "League Spartan",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.tag{margin:8px 0 0;font:400 15px/1.35 "League Spartan",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--steel)}
+.contact{display:grid;grid-template-columns:repeat(2,max-content);gap:12px 40px;margin-top:26px;padding-top:16px;border-top:1px solid rgba(157,186,214,.35);font:400 15.5px/1.35 "League Spartan",sans-serif;letter-spacing:.02em}
+.contact>div{white-space:nowrap}
+.contact small{display:block;margin-bottom:3px;font:600 10.5px/1.2 "League Spartan",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--steel)}
+.contact a{text-decoration:none;border-bottom:1px solid rgba(157,186,214,.55)}
+.contact a:hover{border-bottom-color:#fff}
+.bio p{margin:0 0 18px;font-size:16.5px;line-height:1.6;color:#e7ecf2}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{padding:4px 10px;font-size:13.5px;line-height:1.35}
+.top .chips li{border:1px solid rgba(157,186,214,.55);color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{appearance:none;display:inline-flex;align-items:center;min-height:44px;padding:12px 18px;border:1px solid currentColor;background:transparent;color:inherit;font:600 14px/1 "League Spartan",sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn.solid{background:#fff;border-color:#fff;color:var(--navy)}
+.btn:hover{background:rgba(255,255,255,.12)}
+.btn.solid:hover{background:#e6edf5}
+.btn:disabled{opacity:.6;cursor:progress}
+.h{margin:0 0 20px;padding-bottom:8px;border-bottom:2px solid var(--ink);font:800 20px/1 "League Spartan",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.idx{padding-top:clamp(36px,5vw,64px)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.cards.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards.c1{grid-template-columns:minmax(0,1fr);max-width:560px}
+.card{display:block;border:1px solid var(--rule);background:#fff;color:inherit;text-decoration:none;transition:border-color .15s}
+.card:hover{border-color:var(--navy)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--tint)}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:14px 16px 16px}
+.card h3{margin:0;font-size:21px;font-weight:700;line-height:1.15}
+.card .m{margin-top:4px;font-size:13.5px;color:var(--mut)}
+.card p{margin:8px 0 0;font-size:15px;line-height:1.5;color:var(--body)}
+.sheet{position:relative;margin-block:clamp(30px,4vw,52px);border:1.5px solid var(--navy);background:#fff}
+.sheet::before{content:"";position:absolute;inset:6px;border:1px solid var(--hair);pointer-events:none}
+.zt{position:absolute;background:var(--navy)}
+.zt.h1{top:-1px;width:1.5px;height:10px}
+.zt.h2{bottom:-1px;width:1.5px;height:10px}
+.zt.v{top:50%;height:1.5px;width:10px}
+.sbody{position:relative;padding:clamp(22px,3.6vw,46px)}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 36px;align-items:start;margin-bottom:clamp(22px,3vw,34px)}
+.shead h2{margin:0;font-size:clamp(30px,4vw,46px);font-weight:800;line-height:1.02;letter-spacing:-.01em}
+.sum{margin:12px 0 0;max-width:62ch;font-size:clamp(16px,1.6vw,18.5px);line-height:1.5;color:#3a4354}
+.tb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:340px;max-width:100%;justify-self:end;border:1px solid var(--ink);font-size:14px;line-height:1.35}
+.tb>div{padding:7px 10px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.tb>div:nth-child(2n){border-right:0}
+.tb>div:nth-last-child(-n+2){border-bottom:0}
+.tb small{display:block;margin-bottom:2px;font:600 10.5px/1.2 "League Spartan",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:stretch}
+.hero.tall{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.hero figure{position:relative;margin:0;min-height:340px;border:1px solid var(--rule);background:var(--tint);overflow:hidden}
+.hero.tall figure{min-height:560px}
+.hero figure>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.aside{display:flex;flex-direction:column;gap:24px}
+.k{margin:0 0 10px;font:700 12.5px/1 "League Spartan",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.spec{position:relative;padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.spec:nth-child(2n){padding-left:16px;border-left:1px solid var(--rule)}
+.spec b{display:block;font:800 clamp(28px,3vw,38px)/1 "League Spartan",sans-serif;letter-spacing:-.01em;color:var(--navy);white-space:nowrap}
+.spec span{display:block;margin-top:6px;font-size:14px;line-height:1.4;color:var(--mut)}
+.sheet .chips li{border:1px solid var(--rule);background:var(--tint);color:#2b3343}
+.secs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,32px) clamp(22px,3vw,40px);margin-top:clamp(28px,3.6vw,42px)}
+.secs.n2,.secs.n4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.secs.n1{grid-template-columns:minmax(0,1fr)}
+.sec h3{margin:0 0 10px;padding-bottom:7px;border-bottom:1px solid var(--ink);font:700 13px/1.1 "League Spartan",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.sec p{margin:0 0 10px;font-size:15.5px;line-height:1.6;color:var(--body)}
+.sec ul{margin:0;padding-left:18px;font-size:15.5px;line-height:1.55;color:var(--body)}
+.sec li{margin-bottom:4px}
+.raw{white-space:pre-wrap}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px;margin-top:clamp(28px,3.6vw,42px)}
+.figs.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.figs.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fig{margin:0}
+.box{position:relative;aspect-ratio:4/3;border:1px solid var(--rule);background:#fff;overflow:hidden}
+.box img,.box video{width:100%;height:100%}
+.box.cover img{object-fit:cover}
+.box.contain img{object-fit:contain;padding:6px}
+.box img{cursor:zoom-in}
+.box video{object-fit:contain;background:var(--ink)}
+.lnk{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;text-decoration:none}
+.lnk img{position:absolute;inset:0;object-fit:cover;opacity:.55;cursor:pointer}
+.play{position:relative;display:inline-flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(28,34,48,.85);font:600 13px/1 "League Spartan",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.play::before{content:"";border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.fig figcaption{margin-top:8px;font-size:14px;line-height:1.45;color:#3a4354}
+.fig figcaption b{margin-right:7px;font:700 12px "League Spartan",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+.foot{color:#fff;padding-top:clamp(40px,5vw,64px);padding-bottom:calc(clamp(28px,4vw,44px) + env(safe-area-inset-bottom,0px))}
+.foot .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 48px;align-items:end}
+.foot h2{margin:0 0 12px;font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.02;text-transform:uppercase}
+.foot p{margin:0;max-width:52ch;font-size:16.5px;color:#e3e9f0}
+.foot dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0;font-size:15.5px}
+.foot dt{font:600 11px/1.9 "League Spartan",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--steel)}
+.foot dd{margin:0;overflow-wrap:anywhere}
+.foot dd a{text-decoration:none;border-bottom:1px solid rgba(157,186,214,.55)}
+.fine{grid-column:1/-1;margin-top:8px;padding-top:14px;border-top:1px solid rgba(157,186,214,.3);font-size:13px;color:var(--steel)}
+.fine.sitel{margin-top:0;padding-top:0;border-top:0}
+.lb{max-width:96vw;max-height:94vh;padding:0;border:0;background:transparent}
+.lb::backdrop{background:rgba(20,24,34,.9)}
+.lb img{max-width:96vw;max-height:88vh;object-fit:contain;background:#fff;cursor:zoom-out}
+.lb p{margin:8px 0 0;color:#fff;font-size:14px;text-align:center}
+.efab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:8px}
+.ebtn{appearance:none;min-height:44px;padding:12px 16px;border:1px solid var(--navy);background:#fff;color:var(--navy);font:600 13.5px/1 "League Spartan",sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;box-shadow:0 2px 10px rgba(28,34,48,.12)}
+.ebtn.solid{background:var(--navy);color:#fff}
+.ebtn:disabled{opacity:.6;cursor:progress}
+.ebar{position:fixed;z-index:40;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px var(--gr) calc(10px + env(safe-area-inset-bottom,0px)) var(--gl);background:#fff;border-top:2px solid var(--navy);box-shadow:0 -4px 18px rgba(28,34,48,.1)}
+.ebar p{flex:1 1 280px;margin:0;font-size:14px;line-height:1.4;color:var(--mut)}
+.ebar .ebtn{box-shadow:none}
+body.editing{padding-bottom:110px}
+body.editing [data-k]{outline:1px dashed rgba(47,95,143,.5);outline-offset:3px;cursor:text}
+body.editing .top [data-k],body.editing .foot [data-k]{outline-color:rgba(157,186,214,.7)}
+body.editing [data-k]:focus{outline:2px solid var(--blue);background:rgba(157,186,214,.14)}
+body.editing [data-k]:empty::before{content:"Click to type";color:#9aa3b2}
+.ectl{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.mini{appearance:none;min-height:32px;padding:7px 10px;border:1px solid var(--navy);background:#fff;color:var(--navy);font:600 12px/1 "League Spartan",sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.mini:hover{background:var(--tint)}
+.mini.x{border-color:var(--red);color:var(--red)}
+.mini.on{background:var(--navy);color:#fff}
+select.mini{padding-right:6px}
+.sctl{position:absolute;top:-17px;left:18px;z-index:3;margin:0;padding:0 6px;background:#fff}
+.hctl{position:absolute;left:10px;bottom:10px;z-index:3;margin:0}
+.spec .mini.x{position:absolute;top:8px;right:6px;min-height:26px;padding:4px 7px}
+.addbox{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;border:1.5px dashed var(--rule);background:var(--tint);text-align:center}
+.addbox input{width:100%;min-height:40px;padding:8px 10px;border:1px solid var(--rule);font:16px Lato,sans-serif}
+.toast{position:fixed;z-index:60;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);max-width:min(92vw,520px);padding:12px 16px;background:var(--ink);color:#fff;font-size:14.5px;line-height:1.4;box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.toast button{margin-left:10px;padding:4px 8px;border:1px solid #fff;background:transparent;color:#fff;font:600 12px "League Spartan",sans-serif;text-transform:uppercase;cursor:pointer}
+@media(max-width:900px){.top .in{grid-template-columns:minmax(0,1fr)}.secs{grid-template-columns:repeat(2,minmax(0,1fr))}.foot .in{grid-template-columns:minmax(0,1fr)}.figs.c4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero,.hero.tall{grid-template-columns:minmax(0,1fr)}.hero figure{min-height:0;aspect-ratio:3/2}.hero.tall figure{min-height:0;aspect-ratio:4/5}.shead{grid-template-columns:minmax(0,1fr)}.tb{justify-self:stretch;width:auto}}
+@media(max-width:600px){.cards[class]{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:118px minmax(0,1fr)}.card .ph{aspect-ratio:auto;min-height:118px}.card .tx{padding:12px 14px}.card h3{font-size:18px}.card p{display:none}.secs,.secs.n2,.secs.n4{grid-template-columns:minmax(0,1fr)}.figs[class]{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.fig figcaption{font-size:13px}.spec b{font-size:28px}.contact{display:flex;flex-wrap:wrap;gap:12px 22px}.contact>div{white-space:normal;overflow-wrap:anywhere}.dim span{font-size:10px;letter-spacing:.1em}.zt{display:none}.ebar .long{display:none}.ebar{gap:8px}.ebar .ebtn{flex:1 1 auto;justify-content:center;padding:12px 10px}.sctl{position:relative;top:auto;left:auto;padding:12px 12px 0;background:transparent}body.editing{padding-bottom:150px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+<noscript><p style="padding:24px;font:16px sans-serif">This portfolio needs JavaScript. You can also <a href="Dylan-Betteridge-Portfolio.pdf">download the PDF version</a>.</p></noscript>
+<div id="root"></div>
+<script type="application/json" id="data">{"profile":{"name":"Dylan Betteridge","title":"BYU Mechanical Engineering Student · Design Engineer","tagline":"Seeking a Summer 2027 mechanical engineering internship","degree":"B.S. Mechanical Engineering · BYU · 2030","bio":"I'm a sophomore in mechanical engineering at Brigham Young University with a 4.0 GPA, and I learn by building. I design parts in Onshape and Fusion 360, prototype them with FDM and SLA printing, and make what I can't print on a manual mill and lathe. I also lead BYU's Intro to Fixed Wing team, where I teach 20+ students to design, build and fly UAVs.","skills":["Onshape","Fusion 360","FDM & SLA printing","Manual mill & lathe","UAV design & piloting","Prototyping"],"email":"dylanneil@gmail.com","phone":"208-914-8764","linkedin":"www.linkedin.com/in/dylan-betteridge","location":"Nampa, ID","cta":"I'm looking for a Summer 2027 mechanical engineering internship where I can design, build and test real hardware.","updated":"December 2026","siteUrl":""},"projects":[{"id":"stol-uav","title":"STOL Fixed-Wing UAV","summary":"A fully custom short-takeoff-and-landing aircraft with working flaps and a pilot-triggered payload drop, built from two sheets of foam board and 3D-printed parts.","dates":"Winter 2026","context":"Personal project","role":"Designer, builder and pilot","hero":{"src":"media/uav-hero.jpg","alt":"Finished white foam-board STOL aircraft on grass","pos":"50% 50%","shape":"wide"},"specs":[{"v":"20 min","l":"flight time on one 3S 2200 mAh battery"},{"v":"3","l":"airframes built to reach a stable design"},{"v":"3","l":"landing gear versions before one held up"},{"v":"2","l":"sheets of foam board; every other part custom printed"}],"sections":[{"h":"Goal","t":"Build a fixed-wing UAV that takes off and lands in a short space, flies slowly under control, and drops a payload on command."},{"h":"Requirements","t":"- 100% custom design\n- Airframe from two sheets of standard foam board\n- All other parts 3D modeled and printed\n- Working flaps for slow flight\n- Payload release triggered by the pilot"},{"h":"Design & iteration","t":"My first two aircraft never flew. For the third, I lowered the wing loading and switched to a high-wing layout for more stability, and that design flew. Whenever the build showed a weak point, I modeled and printed a custom support to stiffen it. The landing gear took three versions: the first two weren't strong enough, and the third, a plywood base with thick steel wire, held up."},{"h":"Build","t":"Standard foam board, hot glue and tape for the airframe. Structural parts like the firewall and battery mount printed in PETG; aerodynamic parts like the wheel pants printed in lightweight LW-PLA. Control surfaces, flaps and the payload release driven by 9 g servos."},{"h":"Results","t":"The aircraft flies 20 minutes on a single 3S 2200 mAh battery, takes off and lands on a very short strip, slows way down with the flaps deployed, drops payloads on the pilot's command, and can even fly aerobatics."},{"h":"What I learned","t":"How to program flaps and a payload-drop system on an aircraft, and how wing loading and wing position drive stability. I'm carrying these lessons into my next UAV builds."}],"skills":["3D modeling","3D printing","Aircraft design","Aircraft construction","Prototyping"],"figures":[{"kind":"video","src":"media/uav-payload-drop.mp4","poster":"media/uav-payload-drop-poster.jpg","cap":"Payload drop on the pilot's command","fit":"contain"},{"kind":"video","src":"media/uav-mechanisms.mp4","poster":"media/uav-mechanisms-poster.jpg","cap":"Mechanisms walkthrough: control surfaces, servos and internal wiring","fit":"contain"},{"kind":"img","src":"media/uav-wheelpants-cad.jpg","cap":"Aerodynamic wheel pants (CAD), printed in LW-PLA","fit":"contain"},{"kind":"img","src":"media/uav-firewall-cad.jpg","cap":"Motor firewall (CAD), printed in PETG","fit":"contain"},{"kind":"img","src":"media/uav-battery-cad.jpg","cap":"Battery mount (CAD)","fit":"contain"},{"kind":"img","src":"media/uav-attempt1.jpg","cap":"Attempt 1: didn't fly","fit":"cover"},{"kind":"img","src":"media/uav-attempt2.jpg","cap":"Attempt 2: didn't fly, which led to the high-wing redesign","fit":"cover"}]},{"id":"tensegrity","title":"Adjustable Tensegrity Structure","summary":"A hand-adjustable class 1 tensegrity tower for testing compliant mechanisms and flexible \"elephant trunk\" robots, controlled by pulling three cables.","dates":"Fall 2026","context":"BYU SMASH Lab","role":"Research assistant: design and build","hero":{"src":"media/tensegrity-hero.jpg","alt":"Tensegrity tower of wooden dowels, blue printed nodes and black elastic cord","pos":"50% 50%","shape":"tall"},"specs":[{"v":"Class 1","l":"tensegrity: one compression member per node"},{"v":"3","l":"non-elastic cables bend the whole structure"},{"v":"4","l":"node designs, printed and tested"},{"v":"By hand","l":"every elastic cord adjusts without tools"}],"sections":[{"h":"Goal","t":"Design a tensegrity structure that lab members can adjust by hand and use as a test bed for compliant mechanisms and flexible \"elephant trunk\" robots."},{"h":"Requirements","t":"- Class 1 tensegrity: only one compression member per node\n- Controlled only by pulling cables\n- Elastic tension members that bend easily but still let the structure stand on its own\n- Easy to adjust by hand"},{"h":"Design & iteration","t":"Two problems drove the design. First, I tested several elastic cords to find one with the right stiffness. Second, each node had to grip the elastic tightly enough to hold the tower up under its own weight while still letting someone adjust the cord by hand. I prototyped and reprinted the node through several versions to get that friction right."},{"h":"Build","t":"Wooden dowels for the compression members, 3D-printed PLA nodes and base mounts, elastic cord for the tension network, and non-elastic cord for the three control cables."},{"h":"Results","t":"The finished structure stands on its own, adjusts easily by hand, and bends under control when the three non-elastic cables are pulled."},{"h":"What I learned","t":"Tensegrity design, and how fast prototyping pays off when a part has to balance two competing needs: holding firm and adjusting easily."}],"skills":["3D modeling","3D printing","Prototyping","Researching solutions","Tensegrity design"],"figures":[{"kind":"video","src":"media/tensegrity-motion.mp4","poster":"media/tensegrity-motion-poster.jpg","cap":"The tower bending under control as the cables are pulled","fit":"contain"},{"kind":"img","src":"media/tensegrity-top.jpg","cap":"Top view of the finished structure","fit":"cover"},{"kind":"img","src":"media/tensegrity-node-v1-cad.jpg","cap":"Node prototype 1 (CAD)","fit":"contain"},{"kind":"img","src":"media/tensegrity-node-v2-cad.jpg","cap":"Node prototype 2 (CAD)","fit":"contain"},{"kind":"img","src":"media/tensegrity-node-v3-cad.jpg","cap":"Node prototype 3 (CAD)","fit":"contain"},{"kind":"img","src":"media/tensegrity-node-final-cad.jpg","cap":"Final node: grips the elastic but adjusts by hand","fit":"contain"},{"kind":"img","src":"media/tensegrity-base-cad.jpg","cap":"Base mount (CAD)","fit":"contain"}]},{"id":"mini-cannon","title":"Machined Mini Cannon","summary":"A desk-sized model cannon that I designed in CAD, documented in three drawing sheets, and machined from mild steel on a manual lathe and mill.","dates":"Summer 2026","context":"Personal project","role":"Designer and machinist","hero":{"src":"media/cannon-hero.jpg","alt":"Finished mild steel mini cannon on a countertop","pos":"50% 45%","shape":"wide"},"specs":[{"v":"3.7°","l":"barrel taper, turned on a manual lathe"},{"v":"3","l":"fully dimensioned drawing sheets"},{"v":"M5","l":"pivot bolt sets an adjustable aim angle"},{"v":"Steel","l":"every part machined from mild steel"}],"sections":[{"h":"Goal","t":"Get comfortable with machining by taking a small project all the way from CAD model to finished metal."},{"h":"Requirements","t":"- Design every part myself\n- Machine all parts from mild steel\n- Adjustable aiming angle (display model only; it doesn't fire)"},{"h":"Design & iteration","t":"I started with a CAD model and a set of dimensioned part drawings, then reviewed the manufacturing process with the lab assistants before cutting any metal. Tapping the small M2 holes that join the base plates didn't go as planned, so I changed course and had the base welded together instead."},{"h":"Build","t":"Mild steel stock, a manual lathe for the barrel, a manual mill for the base and side plates, and hand files for finishing."},{"h":"Results","t":"A finished mini cannon with an adjustable aiming angle. It's a display model and doesn't fire."},{"h":"What I learned","t":"How to run a manual mill and lathe, how to machine from my own drawings, and when to change the plan if a process isn't working. I'll use these skills on more machining projects."}],"skills":["Manual lathe","Manual mill","Technical drawings","CAD"],"figures":[{"kind":"img","src":"media/cannon-cad.jpg","cap":"CAD model","fit":"contain"},{"kind":"img","src":"media/cannon-drawing-1.jpg","cap":"Drawing sheet 1: barrel, with section views","fit":"contain"},{"kind":"img","src":"media/cannon-drawing-2.jpg","cap":"Drawing sheet 2: base plate with tapped M2 holes","fit":"contain"},{"kind":"img","src":"media/cannon-drawing-3.jpg","cap":"Drawing sheet 3: side plate with M5 pivot","fit":"contain"}]}]}</script>
+<script id="app">{
+const SKEL='';
+const FONTS='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;600;700;800&family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">';
+const FONTFILES={'Lato-Bold':'media/fonts/Lato-Bold.ttf','Lato-Italic':'media/fonts/Lato-Italic.ttf','Lato-Regular':'media/fonts/Lato-Regular.ttf','LeagueSpartan-ExtraBold':'media/fonts/LeagueSpartan-ExtraBold.ttf','LeagueSpartan-Regular':'media/fonts/LeagueSpartan-Regular.ttf','LeagueSpartan-SemiBold':'media/fonts/LeagueSpartan-SemiBold.ttf'};
+const STATIC_PDF='Dylan-Betteridge-Portfolio.pdf';
+const JSPDF='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
+const ORIG=document.getElementById('data').textContent;
+const D=JSON.parse(ORIG);
+let S=JSON.parse(ORIG);
+let editing=false,editable=false,art=null,assets=null,dl=null,linkFor=null,armed=null,toastTimer=null;
+const root=document.getElementById('root');
+const ML=new Set(['bio','summary','t','cta']);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>{u=String(u||'');return /^(https:\/\/|media\/|\/_blob\/)/.test(u)?u:''};
+const pos=v=>/^\d{1,3}% \d{1,3}%$/.test(v||'')?v:'50% 50%';
+const get=(o,p)=>p.split('.').reduce((a,k)=>a==null?a:a[k],o);
+function put(o,p,v){const ks=p.split('.'),last=ks.pop();const t=ks.reduce((a,k)=>a[k],o);if(t)t[last]=v}
+function E(k,tag,cls){const v=get(S,k);const txt=Array.isArray(v)?v.join(', '):v;return '<'+tag+(cls?' class="'+cls+'"':'')+' data-k="'+k+'"'+(ML.has(k.split('.').pop())?' data-ml="1"':'')+'>'+esc(txt)+'</'+tag+'>'}
+function fmt(t){let h='',ul=false,para=[];const flush=()=>{if(para.length){h+='<p>'+esc(para.join(' '))+'</p>';para=[]}};
+  for(const ln of String(t||'').split('\n')){const m=ln.match(/^\s*[-•]\s+(.*)/);
+    if(m){flush();if(!ul){h+='<ul>';ul=true}h+='<li>'+esc(m[1])+'</li>'}
+    else{if(ul){h+='</ul>';ul=false}if(ln.trim())para.push(ln.trim());else flush()}}
+  if(ul)h+='</ul>';flush();return h}
+function blocks(t){const out=[];let para=[];const flush=()=>{if(para.length){out.push({type:'p',text:para.join(' ')});para=[]}};
+  for(const ln of String(t||'').split('\n')){const m=ln.match(/^\s*[-•]\s+(.*)/);if(m){flush();out.push({type:'li',text:m[1]})}else if(ln.trim())para.push(ln.trim());else flush()}
+  flush();return out}
+const chips=a=>'<ul class="chips">'+(a||[]).map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>';
+
+function header(p){
+  const li=String(p.linkedin||'').replace(/^https?:\/\//,'');
+  return '<header class="top band grid-bg"><div class="in"><div>'+
+    '<h1 class="name">'+E('profile.name','span')+'</h1>'+
+    '<div class="dim"><i style="left:0"></i><i style="right:0"></i><b class="l"></b><b class="r"></b>'+E('profile.degree','span')+'</div>'+
+    '<p class="sub">'+E('profile.title','span')+'</p>'+
+    '<p class="tag">'+E('profile.tagline','span')+'</p>'+
+    '<div class="contact"><div><small>Phone</small><a href="tel:'+esc(String(p.phone||'').replace(/[^0-9+]/g,''))+'">'+E('profile.phone','span')+'</a></div>'+
+    '<div><small>Email</small><a href="mailto:'+esc(p.email)+'">'+E('profile.email','span')+'</a></div>'+
+    '<div><small>LinkedIn</small><a href="https://'+esc(li)+'" target="_blank" rel="noopener">'+E('profile.linkedin','span')+'</a></div>'+
+    '<div><small>Location</small>'+E('profile.location','span')+'</div></div>'+
+    '</div><div class="bio"><p>'+E('profile.bio','span')+'</p>'+(editing?E('profile.skills','p','chips-edit'):chips(p.skills))+
+    '<div class="actions"><a class="btn solid" href="#projects">View projects</a>'+(dl?'<button class="btn" type="button" data-act="pdf">Download PDF</button>':STATIC_PDF?'<a class="btn" href="'+esc(STATIC_PDF)+'" download>Download PDF</a>':'')+'</div></div></div></header>'}
+
+function index(){
+  const n=S.projects.length,cols=n===4?2:Math.max(1,Math.min(3,n));
+  return '<section class="idx band" id="projects"><div class="in"><h2 class="h">Projects</h2><div class="cards c'+cols+'">'+
+    S.projects.map(pr=>'<a class="card" href="#p-'+esc(pr.id)+'"><div class="ph">'+(safe(pr.hero.src)?'<img src="'+esc(safe(pr.hero.src))+'" alt="" loading="lazy" style="object-position:'+pos(pr.hero.pos)+'">':'')+
+      '</div><div class="tx"><h3>'+esc(pr.title)+'</h3><div class="m">'+esc(pr.dates)+' · '+esc(pr.context)+'</div><p>'+esc(pr.summary)+'</p></div></a>').join('')+'</div></div></section>'}
+
+function sheet(pr,i,n){
+  const b='projects.'+i,tall=pr.hero.shape==='tall';
+  const sec=(s,j)=>'<div class="sec"><h3>'+E(b+'.sections.'+j+'.h','span')+'</h3>'+(editing?E(b+'.sections.'+j+'.t','div','raw')+
+    '<div class="ectl"><button class="mini x" data-act="delsec" data-i="'+i+'" data-j="'+j+'">Remove section</button></div>':fmt(s.t))+'</div>';
+  const all=pr.sections.map((s,j)=>sec(s,j)),side=tall?all.slice(0,2):[],main=tall?all.slice(2):all;
+  const src=safe(pr.hero.src);
+  const ticks='<i class="zt h1" style="left:25%"></i><i class="zt h1" style="left:50%"></i><i class="zt h1" style="left:75%"></i><i class="zt h2" style="left:25%"></i><i class="zt h2" style="left:50%"></i><i class="zt h2" style="left:75%"></i><i class="zt v" style="left:-1px"></i><i class="zt v" style="right:-1px"></i>';
+  const figs=pr.figures.map((f,j)=>{
+    const fs=safe(f.src),fp=safe(f.poster);let m;
+    if(f.kind==='video')m='<video controls playsinline preload="none"'+(fp?' poster="'+esc(fp)+'"':'')+'><source src="'+esc(fs)+'"></video>';
+    else if(f.kind==='link')m='<a class="lnk" href="'+esc(/^https:\/\//.test(f.url||'')?f.url:'#')+'" target="_blank" rel="noopener">'+(fp?'<img src="'+esc(fp)+'" alt="">':'')+'<span class="play">Watch video</span></a>';
+    else m='<img src="'+esc(fs)+'" alt="'+esc(f.cap)+'" loading="lazy" data-zoom="'+esc(fs)+'">';
+    const d=' data-i="'+i+'" data-j="'+j+'"';
+    return '<figure class="fig"><div class="box '+(f.fit==='cover'?'cover':'contain')+'">'+m+'</div><figcaption><b>Fig. '+(j+1)+'</b>'+E(b+'.figures.'+j+'.cap','span')+'</figcaption>'+
+      (editing?'<div class="ectl">'+(f.kind==='img'?'<button class="mini" data-act="fit"'+d+'>'+(f.fit==='cover'?'Fill frame':'Fit whole image')+'</button>':'')+
+      '<button class="mini" data-act="figl"'+d+' aria-label="Move left">←</button><button class="mini" data-act="figr"'+d+' aria-label="Move right">→</button><button class="mini x" data-act="delfig"'+d+'>Remove</button></div>':'')+'</figure>'}).join('');
+  const add=!editing?'':(linkFor===i?'<figure class="fig"><div class="box addbox"><input id="lk-url" type="url" inputmode="url" placeholder="https://youtu.be/..." aria-label="Video link"><input id="lk-cap" placeholder="Caption" aria-label="Caption"><div class="ectl"><button class="mini on" data-act="linkok" data-i="'+i+'">Add link</button><button class="mini" data-act="linkno">Cancel</button></div></div></figure>':
+    '<figure class="fig"><div class="box addbox"><button class="mini" data-act="addmedia" data-i="'+i+'">+ Photo or video</button><button class="mini" data-act="addlink" data-i="'+i+'">+ Video link</button></div><figcaption>JPG, PNG or MP4 under 20 MB. Longer videos: add a YouTube or Drive link.</figcaption></figure>');
+  return '<section class="sheet" id="p-'+esc(pr.id)+'">'+ticks+
+    (editing?'<div class="ectl sctl"><button class="mini" data-act="up" data-i="'+i+'">Move up</button><button class="mini" data-act="down" data-i="'+i+'">Move down</button><button class="mini x" data-act="delproj" data-i="'+i+'">'+(armed==='p'+i?'Click again to delete':'Delete project')+'</button></div>':'')+
+    '<div class="sbody"><div class="shead"><div><h2>'+E(b+'.title','span')+'</h2>'+E(b+'.summary','p','sum')+'</div>'+
+    '<div class="tb"><div><small>Context</small>'+E(b+'.context','span')+'</div><div><small>Dates</small>'+E(b+'.dates','span')+'</div><div><small>Role</small>'+E(b+'.role','span')+'</div><div><small>Sheet</small>'+(i+1)+' of '+n+'</div></div></div>'+
+    '<div class="hero'+(tall?' tall':'')+'"><figure>'+(src?'<img src="'+esc(src)+'" alt="'+esc(pr.hero.alt||pr.title)+'" data-zoom="'+esc(src)+'" style="object-position:'+pos(pr.hero.pos)+'">':'')+
+    (editing?'<div class="ectl hctl"><button class="mini" data-act="hero" data-i="'+i+'">'+(src?'Replace photo':'Add photo')+'</button><select class="mini" data-act="heropos" data-i="'+i+'" aria-label="Photo crop">'+
+      [['50% 0%','Crop: top'],['50% 50%','Crop: center'],['50% 100%','Crop: bottom']].map(o=>'<option value="'+o[0]+'"'+(pos(pr.hero.pos)===o[0]?' selected':'')+'>'+o[1]+'</option>').join('')+
+      '</select><button class="mini" data-act="shape" data-i="'+i+'">'+(tall?'Layout: tall photo':'Layout: wide photo')+'</button></div>':'')+'</figure>'+
+    '<div class="aside"><div><p class="k">Key figures</p><div class="specs">'+pr.specs.map((s,j)=>'<div class="spec">'+E(b+'.specs.'+j+'.v','b')+E(b+'.specs.'+j+'.l','span')+
+      (editing?'<button class="mini x" data-act="delspec" data-i="'+i+'" data-j="'+j+'" aria-label="Remove key figure">×</button>':'')+'</div>').join('')+'</div>'+
+      (editing?'<div class="ectl"><button class="mini" data-act="addspec" data-i="'+i+'">+ Key figure</button></div>':'')+'</div>'+
+      side.join('')+'<div><p class="k">Skills</p>'+(editing?E(b+'.skills','p','chips-edit'):chips(pr.skills))+'</div></div></div>'+
+    '<div class="secs n'+Math.min(main.length,6)+'">'+main.join('')+'</div>'+(editing?'<div class="ectl"><button class="mini" data-act="addsec" data-i="'+i+'">+ Section</button></div>':'')+
+    '<div class="figs c'+figCols(pr.figures.length+(editing?1:0))+'">'+figs+add+'</div></div></section>'}
+const figCols=n=>n<=2?2:(n===4||n===7||n===8)?4:3;
+
+function footer(p){
+  const li=String(p.linkedin||'').replace(/^https?:\/\//,'');
+  return '<footer class="foot band grid-bg"><div class="in"><div><h2>Let\'s talk</h2>'+E('profile.cta','p')+'</div>'+
+    '<dl><dt>Email</dt><dd><a href="mailto:'+esc(p.email)+'">'+esc(p.email)+'</a></dd><dt>Phone</dt><dd>'+esc(p.phone)+'</dd>'+
+    '<dt>LinkedIn</dt><dd><a href="https://'+esc(li)+'" target="_blank" rel="noopener">'+esc(li)+'</a></dd><dt>Based in</dt><dd>'+esc(p.location)+'</dd></dl>'+
+    '<p class="fine">'+esc(p.name)+' · Portfolio updated '+E('profile.updated','span')+'</p>'+(editing?'<p class="fine sitel">Website link printed in the PDF (optional): '+E('profile.siteUrl','span')+'</p>':'')+'</div></footer>'}
+
+function render(){
+  const n=S.projects.length;
+  root.innerHTML=header(S.profile)+index()+'<main class="band"><div class="in">'+S.projects.map((pr,i)=>sheet(pr,i,n)).join('')+
+    (editing?'<div class="ectl" style="justify-content:center;margin:0 0 48px"><button class="ebtn" data-act="addproj">+ Add a project</button></div>':'')+'</div></main>'+footer(S.profile);
+  document.body.classList.toggle('editing',editing);
+  if(editing)root.querySelectorAll('[data-k]').forEach(el=>{try{el.contentEditable='plaintext-only'}catch(e){}if(el.contentEditable!=='plaintext-only')el.contentEditable='true'});
+  chrome()}
+
+function chrome(){
+  let el=document.getElementById('echrome');
+  if(!el){el=document.createElement('div');el.id='echrome';document.body.appendChild(el)}
+  if(!editable){el.innerHTML='';return}
+  el.innerHTML=editing?'<div class="ebar" role="region" aria-label="Editing"><p><b>Editing.</b> Click any outlined text to change it.<span class="long"> Separate skills with commas, and start a line with "- " for a bullet.</span> Nothing is saved until you press Save.</p>'+
+    '<button class="ebtn" data-act="cancel">Discard changes</button>'+(dl?'<button class="ebtn" data-act="pdf">Download PDF</button>':'')+'<button class="ebtn solid" data-act="save">Save changes</button></div>':
+    '<div class="efab"><button class="ebtn solid" data-act="edit">Edit portfolio</button></div>'}
+
+function toast(msg,ms,btns){
+  let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.className='toast';t.setAttribute('role','status');document.body.appendChild(t)}
+  t.hidden=false;t.textContent=msg;(btns||[]).forEach(([l,fn])=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>{t.hidden=true;fn()};t.appendChild(b)});
+  clearTimeout(toastTimer);if(ms!==0)toastTimer=setTimeout(()=>{t.hidden=true},ms||4000)}
+const SK='portfolio-draft';
+function stash(){try{sessionStorage.setItem(SK,JSON.stringify(S))}catch(e){}}
+function unstash(){try{sessionStorage.removeItem(SK)}catch(e){}}
+function draft(){try{return sessionStorage.getItem(SK)}catch(e){return null}}
+function zoom(src,alt){let d=document.getElementById('lb');if(!d){d=document.createElement('dialog');d.id='lb';d.className='lb';d.addEventListener('click',()=>d.close());document.body.appendChild(d)}
+  d.innerHTML='<img src="'+esc(src)+'" alt="'+esc(alt||'')+'">'+(alt?'<p>'+esc(alt)+'</p>':'');try{d.showModal()}catch(e){}}
+function pick(accept){return new Promise(res=>{const inp=document.createElement('input');inp.type='file';inp.accept=accept;inp.onchange=()=>res(inp.files[0]||null);inp.click()})}
+async function shrink(file){try{const bm=await createImageBitmap(file);const k=Math.min(1,2000/Math.max(bm.width,bm.height));if(k===1&&file.size<1.5e6)return file;
+  const c=document.createElement('canvas');c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);c.getContext('2d').drawImage(bm,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,'image/jpeg',.86))}catch(e){return null}}
+async function upload(file){
+  if(!file)return null;
+  if(!assets){toast("Uploading isn't available in this view.");return null}
+  let blob=file,type=file.type;
+  if(/^image\/(jpeg|png|webp)$/.test(type)){blob=(await shrink(file))||file;type=blob.type||type}
+  else if(/^video\/(mp4|webm)$/.test(type)){if(file.size>20*1048576){toast('That video is over 20 MB. Add it as a video link instead.',6000);return null}}
+  else{toast('Use a JPG, PNG or WebP photo, or an MP4 video.',5000);return null}
+  toast('Uploading...',0);
+  try{const r=await assets.upload(blob,{type});toast('Uploaded.',1500);return r.url}
+  catch(err){toast(err&&err.code==='too_large'?'That file is too large (20 MB max).':'Upload failed ('+((err&&err.code)||'error')+'). Try again.',5000);return null}}
+function newProject(){return{id:'project-'+Date.now().toString(36),title:'New project',summary:'One sentence about what you built and why it matters.',dates:'Season year',context:'Personal project',role:'Designer and builder',
+  hero:{src:'',alt:'',pos:'50% 50%',shape:'wide'},specs:[{v:'0',l:'Key number and what it measures'}],
+  sections:[{h:'Goal',t:''},{h:'Requirements',t:''},{h:'Design & iteration',t:''},{h:'Build',t:''},{h:'Results',t:''},{h:'What I learned',t:''}],skills:[],figures:[]}}
+function move(a,i,d){const j=i+d;if(j<0||j>=a.length)return;[a[i],a[j]]=[a[j],a[i]]}
+function shapeOf(url){return new Promise(r=>{const im=new Image();im.onload=()=>r(im.naturalHeight>im.naturalWidth*1.1?'tall':'wide');im.onerror=()=>r('wide');im.src=url})}
+
+async function save(btn){
+  if(!art){toast("Saving isn't available in this view.");return}
+  if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();
+  stash();
+  const json=JSON.stringify(S).replace(/</g,'\\u003c');
+  const html=SKEL+'<title>'+esc(S.profile.name||'My')+' Portfolio</title><meta name="claude:viewport-fit-sides" content="cover">'+FONTS+
+    '<style id="css">'+document.getElementById('css').textContent+'</style><div id="root"></div><script type="application/json" id="data">'+json+'<\/script><script id="app">'+document.getElementById('app').textContent+'<\/script>\n</body></html>';
+  btn.disabled=true;btn.textContent='Saving...';
+  try{await art.publish(html);toast('Saved. Reloading...',0)}
+  catch(err){btn.disabled=false;btn.textContent='Save changes';const c=err&&err.code;
+    if(c==='conflict')toast('A newer version was saved somewhere else. Loading it now; your edits stay in this tab to restore.',8000);
+    else if(['not_writer','not_granted','not_declared','capability_disabled','capability_removed','consent_required'].includes(c)){toast("This view is read-only, so changes can't be saved here.",6000);editable=false;editing=false;render()}
+    else if(c==='too_large')toast('The page is too large to save. Remove a video and try again.',6000);
+    else if(c==='rate_limited')toast('Saving too often. Wait a moment, then try again.',5000);
+    else toast("Couldn't save ("+(c||'error')+'). Try again.',5000)}}
+
+document.addEventListener('input',e=>{const el=e.target.closest&&e.target.closest('[data-k]');if(!el||!editing)return;
+  let v=el.innerText.replace(/ /g,' ');if(!el.dataset.ml)v=v.replace(/\s*\n+\s*/g,' ');else v=v.replace(/\n+$/,'');
+  const k=el.dataset.k;if(/(^|\.)skills$/.test(k))v=v.split(',').map(s=>s.trim()).filter(Boolean);put(S,k,v);stash()});
+document.addEventListener('keydown',e=>{const el=e.target.closest&&e.target.closest('[data-k]');if(el&&editing&&e.key==='Enter'&&!el.dataset.ml){e.preventDefault();el.blur()}});
+document.addEventListener('paste',e=>{const el=e.target.closest&&e.target.closest('[data-k]');if(!el||!editing)return;e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,el.dataset.ml?t:t.replace(/\s*\n+\s*/g,' '))});
+document.addEventListener('change',e=>{const a=e.target.closest&&e.target.closest('[data-act="heropos"]');if(a){S.projects[+a.dataset.i].hero.pos=pos(a.value);stash();render()}});
+document.addEventListener('click',async e=>{
+  const a=e.target.closest('[data-act]');
+  if(editing&&!a&&e.target.closest('a')&&e.target.closest('[data-k]')){e.preventDefault();return}
+  const z=!editing&&!a&&e.target.closest('[data-zoom]');if(z){zoom(z.dataset.zoom,z.alt);return}
+  if(!a||a.tagName==='SELECT')return;
+  const act=a.dataset.act,i=+a.dataset.i,j=+a.dataset.j,P=S.projects[i];
+  if(act!=='delproj')armed=null;
+  switch(act){
+    case 'edit':editing=true;render();break;
+    case 'cancel':S=JSON.parse(ORIG);editing=false;linkFor=null;unstash();render();break;
+    case 'save':save(a);break;
+    case 'pdf':makePdf(a);break;
+    case 'addproj':{const np=newProject();S.projects.push(np);stash();render();const el=document.getElementById('p-'+np.id);if(el)el.scrollIntoView({behavior:'smooth'});break}
+    case 'up':move(S.projects,i,-1);stash();render();break;
+    case 'down':move(S.projects,i,1);stash();render();break;
+    case 'delproj':if(armed!=='p'+i){armed='p'+i;a.textContent='Click again to delete';setTimeout(()=>{if(armed==='p'+i){armed=null;a.textContent='Delete project'}},4000);break}
+      armed=null;S.projects.splice(i,1);stash();render();break;
+    case 'addspec':P.specs.push({v:'',l:''});stash();render();break;
+    case 'delspec':P.specs.splice(j,1);stash();render();break;
+    case 'addsec':P.sections.push({h:'New section',t:''});stash();render();break;
+    case 'delsec':P.sections.splice(j,1);stash();render();break;
+    case 'fit':P.figures[j].fit=P.figures[j].fit==='cover'?'contain':'cover';stash();render();break;
+    case 'figl':move(P.figures,j,-1);stash();render();break;
+    case 'figr':move(P.figures,j,1);stash();render();break;
+    case 'delfig':P.figures.splice(j,1);stash();render();break;
+    case 'shape':P.hero.shape=P.hero.shape==='tall'?'wide':'tall';stash();render();break;
+    case 'hero':{const f=await pick('image/jpeg,image/png,image/webp');const url=await upload(f);if(url){P.hero.src=url;P.hero.alt=P.title;P.hero.pos='50% 50%';P.hero.shape=await shapeOf(url);stash();render()}break}
+    case 'addmedia':{const f=await pick('image/jpeg,image/png,image/webp,video/mp4,video/webm');if(!f)break;const vid=/^video\//.test(f.type);const url=await upload(f);
+      if(url){P.figures.push(vid?{kind:'video',src:url,poster:'',cap:'',fit:'contain'}:{kind:'img',src:url,cap:'',fit:'cover'});stash();render()}break}
+    case 'addlink':linkFor=i;render();{const u=document.getElementById('lk-url');if(u)u.focus()}break;
+    case 'linkno':linkFor=null;render();break;
+    case 'linkok':{const u=(document.getElementById('lk-url').value||'').trim(),c=(document.getElementById('lk-cap').value||'').trim();
+      if(!/^https:\/\//.test(u)){toast('Paste the full link, starting with https://');break}
+      P.figures.push({kind:'link',url:u,poster:'',cap:c||'Video',fit:'cover'});linkFor=null;stash();render();break}
+  }});
+
+/* ---------- PDF: landscape letter sheets laid out like engineering drawings ---------- */
+const C={navy:[50,59,76],ink:[28,34,48],mut:[88,98,116],rule:[200,208,218],steel:[157,186,214],white:[255,255,255],link:[47,95,143]};
+function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=()=>rej(new Error('script'));document.head.appendChild(s)})}
+async function b64(url){const r=await fetch(url);if(!r.ok)throw new Error('font');const a=new Uint8Array(await r.arrayBuffer());let s='';for(let i=0;i<a.length;i+=32768)s+=String.fromCharCode.apply(null,a.subarray(i,i+32768));return btoa(s)}
+async function pic(src,w,h,fit,ps){src=safe(src);if(!src)return null;try{const r=await fetch(src);if(!r.ok)return null;const bm=await createImageBitmap(await r.blob());
+  const W=Math.max(2,Math.round(w*2.2)),H=Math.max(2,Math.round(h*2.2)),c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,H);
+  const k=fit==='contain'?Math.min(W/bm.width,H/bm.height)*.96:Math.max(W/bm.width,H/bm.height),dw=bm.width*k,dh=bm.height*k,pp=pos(ps).split(' ').map(v=>parseFloat(v)/100);
+  x.drawImage(bm,(W-dw)*pp[0],(H-dh)*pp[1],dw,dh);return c.toDataURL('image/jpeg',.88)}catch(e){return null}}
+async function buildPdf(st){
+  if(!window.jspdf)await loadScript(JSPDF);
+  const doc=new window.jspdf.jsPDF({orientation:'landscape',unit:'pt',format:'letter',compress:true});
+  const p=st.profile,info=[],ranges=[];let ok=true;
+  try{for(const [f,n] of [['LeagueSpartan-ExtraBold','LSX'],['LeagueSpartan-SemiBold','LSS'],['LeagueSpartan-Regular','LSR'],['Lato-Regular','LR'],['Lato-Bold','LB'],['Lato-Italic','LI']]){doc.addFileToVFS(f+'.ttf',await b64(FONTFILES[f]));doc.addFont(f+'.ttf',n,'normal')}}catch(e){ok=false}
+  const F=(n,sz)=>{if(ok)doc.setFont(n,'normal');else doc.setFont('helvetica',/LSX|LSS|LB/.test(n)?'bold':n==='LI'?'italic':'normal');doc.setFontSize(sz)};
+  const tc=c=>doc.setTextColor(c[0],c[1],c[2]),dc=c=>doc.setDrawColor(c[0],c[1],c[2]),fc=c=>doc.setFillColor(c[0],c[1],c[2]);
+  const fit1=(t,w)=>{t=String(t||'');if(doc.getTextWidth(t)<=w)return t;while(t.length>1&&doc.getTextWidth(t+'...')>w)t=t.slice(0,-1);return t.trim()+'...'};
+  // grid lines as solid navy/steel blends, so every PDF viewer draws them equally faint
+  const grid=(x0,y0,x1,y1)=>{doc.setLineWidth(.4);dc([57,68,86]);for(let x=x0+24;x<x1;x+=24)doc.line(x,y0,x,y1);for(let y=y0+24;y<y1;y+=24)doc.line(x0,y,x1,y);
+    dc([70,84,104]);for(let x=x0+120;x<x1;x+=120)doc.line(x,y0,x,y1);for(let y=y0+120;y<y1;y+=120)doc.line(x0,y,x1,y)};
+  function frame(meta){info.push(meta);dc(C.rule);doc.setLineWidth(.5);doc.rect(12,12,768,588);dc(C.navy);doc.setLineWidth(1.2);doc.rect(26,26,740,560);
+    F('LSR',7);tc(C.mut);dc(C.rule);doc.setLineWidth(.5);
+    for(let k=0;k<4;k++){const cx=26+185*(k+.5);doc.text(String(4-k),cx,21.5,{align:'center'});doc.text(String(4-k),cx,595.5,{align:'center'});if(k){const x=26+185*k;doc.line(x,12,x,26);doc.line(x,586,x,600)}}
+    for(let k=0;k<3;k++){const h=560/3,cy=26+h*(k+.5)+2.5;doc.text('CBA'[k],19,cy,{align:'center'});doc.text('CBA'[k],773,cy,{align:'center'});if(k){const y=26+h*k;doc.line(12,y,26,y);doc.line(766,y,780,y)}}}
+  function head(t,x,y,w){F('LSS',8.5);tc(C.navy);doc.text(String(t).toUpperCase(),x,y,{charSpace:1});dc(C.ink);doc.setLineWidth(.6);doc.line(x,y+4,x+w,y+4)}
+  async function img(src,x,y,w,h,fit,ps){const d=await pic(src,w,h,fit,ps);if(d)doc.addImage(d,'JPEG',x,y,w,h);else{fc([244,246,249]);doc.rect(x,y,w,h,'F')}dc(C.rule);doc.setLineWidth(.5);doc.rect(x,y,w,h)}
+  function spec(s,x,y,w,h,first){dc(C.rule);doc.setLineWidth(.5);doc.line(x,y+h,x+w,y+h);F('LSX',17);tc(C.navy);doc.text(fit1(s.v,w-12),x+(first?0:10),y+21);
+    F('LR',7.8);tc(C.mut);doc.text(doc.splitTextToSize(String(s.l||''),w-(first?12:20)).slice(0,2),x+(first?0:10),y+33,{lineHeightFactor:1.3})}
+  function flow(bl,regions,more){let r=0,y=regions[0].y0;
+    const need=h=>{if(y+h>regions[r].y1){r++;if(r>=regions.length)regions.push(...more());y=regions[r].y0}};
+    for(const b of bl){if(b.type==='h'){need(34);head(b.text,regions[r].x,y+9,regions[r].w);y+=21;continue}
+      const ind=b.type==='li'?9:0;F('LR',8.8);const lines=doc.splitTextToSize(b.text,regions[r].w-ind);
+      lines.forEach((ln,q)=>{need(11.6);F('LR',8.8);tc(C.ink);if(ind&&!q)doc.text('•',regions[r].x+1,y+8.6);doc.text(ln,regions[r].x+ind,y+8.6);y+=11.6});
+      y+=b.type==='li'?1.5:5;if(b.last)y+=7}}
+  /* cover */
+  frame({title:'Engineering Portfolio',dates:p.updated||'',ctx:p.location||''});
+  fc(C.navy);doc.rect(26,26,740,180,'F');grid(26,26,766,206);
+  const nm=String(p.name||'').toUpperCase();let ns=40;F('LSX',ns);while(doc.getTextWidth(nm)>660&&ns>22){ns--;F('LSX',ns)}tc(C.white);doc.text(nm,50,92);
+  const nw=Math.max(200,Math.min(doc.getTextWidth(nm),680)),dy=110;dc(C.steel);doc.setLineWidth(.6);doc.line(50,dy,50+nw,dy);doc.line(50,dy-5,50,dy+5);doc.line(50+nw,dy-5,50+nw,dy+5);
+  fc(C.steel);doc.triangle(50.5,dy,57,dy-2.4,57,dy+2.4,'F');doc.triangle(49.5+nw,dy,43+nw,dy-2.4,43+nw,dy+2.4,'F');
+  F('LSS',6.5);const dg=String(p.degree||'').toUpperCase();if(dg){const dw=doc.getTextWidth(dg)+dg.length*.8;fc(C.navy);doc.rect(50+nw/2-dw/2-6,dy-4.5,dw+12,9,'F');tc(C.steel);doc.text(dg,50+nw/2-dw/2,dy+2.3,{charSpace:.8})}
+  F('LSR',14);tc(C.white);doc.text(fit1(String(p.title||'').toUpperCase(),690),50,134);
+  F('LSR',9.5);tc(C.steel);doc.text(fit1(String(p.tagline||'').toUpperCase(),690),50,150,{charSpace:.3});
+  F('LR',9.5);tc(C.white);doc.text(fit1([p.phone,p.email,String(p.linkedin||'').replace(/^https?:\/\//,''),p.location].filter(Boolean).join('   |   '),690),50,184);
+  head('Profile',50,236,320);F('LR',10);tc(C.ink);const bl=doc.splitTextToSize(String(p.bio||''),320);doc.text(bl,50,256,{lineHeightFactor:1.45});let y=256+bl.length*14.5+14;
+  head('Skills',50,y,320);F('LR',9.5);tc(C.ink);const skl=doc.splitTextToSize((p.skills||[]).join('  ·  '),320);doc.text(skl,50,y+20,{lineHeightFactor:1.4});y+=20+skl.length*13.3+12;
+  if(p.cta){F('LI',9.5);tc(C.mut);const cl=doc.splitTextToSize(String(p.cta),320);doc.text(cl,50,y+4,{lineHeightFactor:1.4});y+=cl.length*13.3+14}
+  if(/^https:\/\//.test(p.siteUrl||'')&&y<550){F('LB',9);tc(C.navy);doc.text('Web version, with videos:',50,y+4);F('LR',9);tc(C.link);doc.textWithLink(fit1(p.siteUrl,320),50,y+17,{url:p.siteUrl})}
+  head('Projects',400,236,352);
+  const N=st.projects.length,rowH=Math.min(96,(524-250)/Math.max(1,N)),th=Math.min(84,rowH-12),tw=th*4/3,rows=[];
+  for(let i=0;i<N;i++){const pr=st.projects[i],ry=250+i*rowH;await img(pr.hero.src,400,ry,tw,th,'cover',pr.hero.pos);
+    const tx=400+tw+14,twd=352-tw-14;F('LSS',12.5);tc(C.navy);doc.text(fit1(pr.title,twd),tx,ry+12);rows.push({tx,ry,twd,pr});
+    F('LR',8.6);tc(C.ink);doc.text(doc.splitTextToSize(String(pr.summary||''),twd).slice(0,Math.max(1,Math.floor((th-30)/11))),tx,ry+38,{lineHeightFactor:1.3})}
+  /* project sheets */
+  for(const pr of st.projects){
+    const meta={title:pr.title,dates:pr.dates,ctx:pr.context},start=info.length+1;
+    doc.addPage();frame(meta);
+    let sz=24;F('LSX',sz);while(doc.getTextWidth(pr.title)>700&&sz>14){sz--;F('LSX',sz)}tc(C.navy);doc.text(String(pr.title||''),44,64);
+    F('LR',10.5);tc(C.mut);const sl=doc.splitTextToSize(String(pr.summary||''),700).slice(0,2);doc.text(sl,44,83,{lineHeightFactor:1.35});
+    const yT=83+sl.length*14+8,tall=pr.hero.shape==='tall',sp=(pr.specs||[]).slice(0,4);let lb;
+    if(tall){const hw=214,hh=Math.min(300,520-yT-40);await img(pr.hero.src,44,yT,hw,hh,'cover',pr.hero.pos);
+      const sx=44+hw+14,swd=372-hw-14,shh=hh/Math.max(1,sp.length);dc(C.ink);doc.setLineWidth(1.2);doc.line(sx,yT,sx+swd,yT);sp.forEach((s,k)=>spec(s,sx,yT+k*shh,swd,shh,true));lb=yT+hh+16}
+    else{const hh=Math.min(226,520-yT-150);await img(pr.hero.src,44,yT,372,hh,'cover',pr.hero.pos);const gy=yT+hh+12,cw=186,chh=50;
+      dc(C.ink);doc.setLineWidth(1.2);doc.line(44,gy,416,gy);sp.forEach((s,k)=>spec(s,44+(k%2)*cw,gy+Math.floor(k/2)*chh,cw,chh,k%2===0));
+      dc(C.rule);doc.setLineWidth(.5);if(sp.length>1)doc.line(44+cw,gy,44+cw,gy+Math.ceil(sp.length/2)*chh);lb=gy+Math.ceil(sp.length/2)*chh+16}
+    F('LSS',7);tc(C.mut);doc.text('SKILLS',44,lb+8,{charSpace:1});F('LR',8.8);tc(C.ink);const sk=doc.splitTextToSize((pr.skills||[]).join('  ·  '),372);doc.text(sk,44,lb+20,{lineHeightFactor:1.3});lb+=20+sk.length*11.5+10;
+    const bl2=[];(pr.sections||[]).forEach(s=>{const bs=blocks(s.t);if(!bs.length&&!s.h)return;bl2.push({type:'h',text:s.h||''});bs.forEach(b=>bl2.push(b));if(bl2.length)bl2[bl2.length-1].last=true});
+    flow(bl2,[{x:436,w:316,y0:yT-4,y1:520},{x:44,w:372,y0:lb+4,y1:578}],()=>{doc.addPage();frame({...meta,title:pr.title+' (cont.)'});return[{x:44,w:708,y0:46,y1:520}]});
+    // photos and drawings only: videos and video links stay on the website
+    const fs=(pr.figures||[]).filter(f=>f.kind==='img'),per=fs.length<=4?4:6;
+    for(let s=0;s<fs.length;s+=per){doc.addPage();frame({...meta,title:pr.title+': figures'});F('LSX',15);tc(C.navy);doc.text(String(pr.title||''),44,56);const ttw=doc.getTextWidth(String(pr.title||''));F('LR',10);tc(C.mut);doc.text('Figures',44+ttw+10,56);
+      const chunk=fs.slice(s,s+per),cols=per===4?2:3,gx=18,gy=16,AW=708,AH=448,cw=(AW-gx*(cols-1))/cols,ch=(AH-gy)/2,ih=ch-30;
+      for(let k=0;k<chunk.length;k++){const f=chunk[k],cx=44+(k%cols)*(cw+gx),cy=72+Math.floor(k/cols)*(ch+gy),isImg=f.kind==='img';
+        const src=isImg?f.src:f.poster;if(safe(src))await img(src,cx,cy,cw,ih,isImg?(f.fit==='cover'?'cover':'contain'):'cover','50% 50%');else{fc(C.navy);doc.rect(cx,cy,cw,ih,'F')}
+        if(!isImg){fc(C.ink);doc.rect(cx+cw/2-36,cy+ih/2-11,72,22,'F');fc(C.white);doc.triangle(cx+cw/2-26,cy+ih/2-6,cx+cw/2-26,cy+ih/2+6,cx+cw/2-16,cy+ih/2,'F');F('LSS',7.5);tc(C.white);doc.text('VIDEO',cx+cw/2-10,cy+ih/2+2.8,{charSpace:.8});
+          const url=f.kind==='link'?f.url:(/^https:\/\//.test(p.siteUrl||'')?p.siteUrl:'');if(/^https:\/\//.test(url||''))doc.link(cx,cy,cw,ih,{url})}
+        F('LSS',7);tc(C.navy);const lab='FIG. '+(s+k+1);doc.text(lab,cx,cy+ih+12,{charSpace:.6});const lw=doc.getTextWidth(lab)+lab.length*.6+6;
+        let cap=String(f.cap||'');if(!isImg)cap+=f.kind==='link'||/^https:\/\//.test(p.siteUrl||'')?' (click to watch)':'';
+        F('LR',8.2);tc(C.ink);const c1=doc.splitTextToSize(cap,cw-lw);doc.text(c1[0]||'',cx+lw,cy+ih+12);if(c1.length>1)doc.text(fit1(c1.slice(1).join(' '),cw),cx,cy+ih+23)}}
+    ranges.push([start,info.length])}
+  const T=info.length;
+  doc.setPage(1);rows.forEach((r,i)=>{const [a,b]=ranges[i];F('LR',8.4);tc(C.mut);doc.text(fit1([r.pr.dates,r.pr.context,(a===b?'Sheet '+a:'Sheets '+a+'-'+b)].filter(Boolean).join('  ·  '),r.twd),r.tx,r.ry+25)});
+  for(let n=1;n<=T;n++){doc.setPage(n);const m=info[n-1],x=460,y=530,w=306,h=56;fc(C.white);doc.rect(x,y,w,h,'F');dc(C.navy);doc.setLineWidth(.8);doc.rect(x,y,w,h);doc.setLineWidth(.5);doc.line(x,y+30,x+w,y+30);
+    F('LSS',5.5);tc(C.mut);doc.text('TITLE',x+5,y+8,{charSpace:.4});F('LSS',12);tc(C.navy);doc.text(fit1(m.title,w-10),x+5,y+23);
+    [[x,96,'Drawn by',p.name],[x+96,78,'Date',m.dates],[x+174,80,'Context',m.ctx],[x+254,52,'Sheet',n+' of '+T]].forEach(([cx,cw,l,v],k)=>{if(k){dc(C.navy);doc.line(cx,y+30,cx,y+h)}
+      F('LSS',5.5);tc(C.mut);doc.text(l.toUpperCase(),cx+5,y+38,{charSpace:.4});F('LR',7.5);tc(C.ink);doc.text(fit1(v,cw-10),cx+5,y+50)})}
+  return doc}
+async function makePdf(btn){
+  if(!dl){toast("Saving files isn't available in this view.");return}
+  const label=btn.textContent;btn.disabled=true;btn.textContent='Building PDF...';
+  try{const doc=await buildPdf(S);await dl.save({filename:String(S.profile.name||'My').trim().replace(/\s+/g,'-')+'-Portfolio.pdf',data:doc.output('blob')})}
+  catch(err){const c=err&&err.code;if(c==='declined'){}else if(c)toast(c==='rate_limited'?'A save is already open. Try again in a moment.':"Couldn't save the PDF ("+c+').',5000);else toast("Couldn't build the PDF. Check your connection and try again.",5000)}
+  finally{btn.disabled=false;btn.textContent=label}}
+window.__portfolioPdf=async()=>(await buildPdf(S)).output('datauristring');
+
+render();
+(async()=>{
+  for(let n=0;n<40&&!(window.claude&&window.claude.use);n++)await new Promise(r=>setTimeout(r,100));
+  if(!(window.claude&&window.claude.use))return;
+  const use=name=>Promise.resolve().then(()=>window.claude.use(name)).catch(()=>null);
+  const [u,a,as,d]=await Promise.all([use('user'),use('artifact'),use('assets'),use('downloads')]);
+  art=a;assets=as;dl=d;
+  editable=!!(art&&u&&await Promise.resolve(u.canEdit()).catch(()=>false));
+  render();
+  if(editable){const dr=draft();if(dr){try{if(JSON.stringify(JSON.parse(dr))!==JSON.stringify(D))toast('You have unsaved edits from earlier.',0,[['Restore',()=>{S=JSON.parse(dr);editing=true;render()}],['Discard',unstash]]);else unstash()}catch(e){unstash()}}}
+})();
+}
+</script>
+</body>
+</html>
